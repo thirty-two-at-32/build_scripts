@@ -26,8 +26,10 @@ echo "============="
 #RELEASE_KEY := $(SIGNING_KEY_PATH)/releasekey
 #PRODUCT_DEFAULT_DEV_CERTIFICATE := $(RELEASE_KEY)
 #PRODUCT_OTA_PUBLIC_KEYS := $(RELEASE_KEY)
-
 # Have to add these flags in device.mk
+
+# Remove FSgen
+rm -rf build/soong/fsgen
 
 # Export
 export BUILD_USERNAME=Germanium 
